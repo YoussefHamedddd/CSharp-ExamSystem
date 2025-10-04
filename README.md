@@ -1,6 +1,6 @@
 Exam System (C# Console Application)
 
-In this project, I built an Exam System using C# (Console Application) where the user can create and take two types of exams:
+In this project, I built an Exam System using C# (Console Application) where the user can create two types of exams:
 🧩 Final Exam (MCQ)
 🧠 Practical Exam (True/False)
 
